@@ -3,7 +3,8 @@
 Consola de Gestion Integral de Escritorio para Windows para la gobernanza, telemetria, ciclo de vida Kanban, resolucion de incidencias y auditoria forense de la Factoria de Software con Inteligencia Artificial (*Autonomous AI Dev Infrastructure*).
 
 Organizacion: **Sdog Farm Software Factory** (`sadogfarm.onmicrosoft.com`)  
-Repositorio Principal: [https://github.com/SADOCKDOG/Console-AI-Dev-Infrastructure](https://github.com/SADOCKDOG/Console-AI-Dev-Infrastructure)
+Repositorio Principal (Única Consola Oficial · ADR-0006): [https://github.com/SADOCKDOG/Console-AI-Dev-Infrastructure](https://github.com/SADOCKDOG/Console-AI-Dev-Infrastructure)  
+CI activa: `.github/workflows/ci.yml` (`xvfb-run -a pytest tests -q`)
 
 ---
 
